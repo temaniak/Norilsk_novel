@@ -1,0 +1,26 @@
+# Local and environment files
+.codex/
+
+# Ren'Py generated outputs
+*.rpyc
+*.rpymc
+*.rpyb
+*.pyc
+*.pyo
+*.potc
+*.rpyc.new
+*.rpyc.bak
+cache/
+game/cache/
+game/saves/
+saves/
+log.txt
+traceback.txt
+errors.txt
+
+# Build and distribution outputs
+build/
+dist/
+renpy-*-sdk/
+*.zip
+*.tar.bz2
